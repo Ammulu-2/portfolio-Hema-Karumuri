@@ -15,7 +15,7 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "3+", label: "years experience" },
+  { value: "4+", label: "years experience" },
   { value: "25+", label: "reusable components shipped" },
   { value: "40%", label: "fewer workflow steps" },
   { value: "30%", label: "fewer UI defects" },
